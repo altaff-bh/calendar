@@ -1949,7 +1949,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:altuff-majlis-20261221T154500Z@altuff
-DTSTAMP:20261220T200000Z
+DTSTAMP:20261220T205500Z
 DTSTART:20261221T154500Z
 DTEND:20261221T164500Z
 SUMMARY:مجلس حسيني – الشيخ حسين الكرزكاني
@@ -1969,6 +1969,31 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:مجلس حسيني – الشيخ حسين الكرزكاني 
  – بعد ساعتين
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:altuff-majlis-20261222T160000Z@altuff
+DTSTAMP:20261220T205500Z
+DTSTART:20261222T160000Z
+DTEND:20261222T170000Z
+SUMMARY:مجلس حسيني – السيد هادي الوداعي
+DESCRIPTION:مجلس حسيني\nالخطيب: السيد هادي الود
+ اعي\nالموعد: الثلاثاء 22 ديسمبر 2026 – 7:00 مس
+ اءً\n12 رجب 1448 هـ\nحسينية شهداء الطف بالمصل
+ ى
+LOCATION:حسينية شهداء الطف بالمصلى
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:مجلس حسيني – السيد هادي الوداعي – 
+ غداً 7:00 مساءً
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:مجلس حسيني – السيد هادي الوداعي – 
+ بعد ساعتين
 TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
