@@ -1997,4 +1997,185 @@ DESCRIPTION:مجلس حسيني – السيد هادي الوداعي –
 TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
+BEGIN:VEVENT
+UID:altuff-majlis-20261223T160000Z@altuff
+DTSTAMP:20261221T000000Z
+DTSTART:20261223T160000Z
+DTEND:20261223T170000Z
+SUMMARY:الليالي الزينبية – السيد هادي الغري
+ في
+DESCRIPTION:الليالي الزينبية\nالخطيب: السيد ها
+ دي الغريفي\nالموعد: ليلة الخميس 23 ديسمبر 2
+ 026 – 7:00 مساءً\nليلة 14 رجب 1448 هـ\nحسينية شهد
+ اء الطف بالمصلى
+LOCATION:حسينية شهداء الطف بالمصلى
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:الليالي الزينبية – السيد هادي الغ
+ ريفي – غداً 7:00 مساءً
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:الليالي الزينبية – السيد هادي الغ
+ ريفي – بعد ساعتين
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:altuff-majlis-20261224T154500Z@altuff
+DTSTAMP:20261221T000000Z
+DTSTART:20261224T154500Z
+DTEND:20261224T164500Z
+SUMMARY:وفاة السيدة زينب – الشيخ عبدعلي ال ض
+ يف
+DESCRIPTION:وفاة السيدة زينب\nالخطيب: الشيخ عبد
+ علي ال ضيف\nالموعد: ليلة الجمعة 24 ديسمبر 20
+ 26 – 6:45 مساءً\nليلة 15 رجب 1448 هـ\nحسينية شهد
+ اء الطف بالمصلى
+LOCATION:حسينية شهداء الطف بالمصلى
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:وفاة السيدة زينب – الشيخ عبدعلي ال
+  ضيف – غداً 6:45 مساءً
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:وفاة السيدة زينب – الشيخ عبدعلي ال
+  ضيف – بعد ساعتين
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:altuff-majlis-20261225T094500Z@altuff
+DTSTAMP:20261221T000000Z
+DTSTART:20261225T094500Z
+DTEND:20261225T104500Z
+SUMMARY:وفاة السيدة زينب – الشيخ حسن العالي
+DESCRIPTION:وفاة السيدة زينب\nالخطيب: الشيخ حسن
+  العالي\nالموعد: يوم الجمعة 25 ديسمبر 2026 – 
+ 12:45 ظهراً\n15 رجب 1448 هـ\nحسينية شهداء الطف ب
+ المصلى
+LOCATION:حسينية شهداء الطف بالمصلى
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:وفاة السيدة زينب – الشيخ حسن العال
+ ي – غداً 12:45 ظهراً
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:وفاة السيدة زينب – الشيخ حسن العال
+ ي – بعد ساعتين
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:altuff-majlis-20261225T154500Z@altuff
+DTSTAMP:20261221T000000Z
+DTSTART:20261225T154500Z
+DTEND:20261225T164500Z
+SUMMARY:الليالي الزينبية – الشيخ مهدي الكرز
+ كاني
+DESCRIPTION:الليالي الزينبية\nالخطيب: الشيخ مه
+ دي الكرزكاني\nالموعد: ليلة السبت 25 ديسمبر
+  2026 – 6:45 مساءً\nليلة 16 رجب 1448 هـ\nحسينية شه
+ داء الطف بالمصلى
+LOCATION:حسينية شهداء الطف بالمصلى
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:الليالي الزينبية – الشيخ مهدي الك
+ رزكاني – غداً 6:45 مساءً
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:الليالي الزينبية – الشيخ مهدي الك
+ رزكاني – بعد ساعتين
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:altuff-majlis-20261226T163000Z@altuff
+DTSTAMP:20261221T000000Z
+DTSTART:20261226T163000Z
+DTEND:20261226T173000Z
+SUMMARY:النواعي الزينبية – الملا أحمد يتيم و
+ الملا حسين المعلم
+DESCRIPTION:النواعي الزينبية\nبمشاركة: الملا أ
+ حمد يتيم والملا حسين المعلم\nالموعد: ليلة
+  الأحد 26 ديسمبر 2026 – 7:30 مساءً\nليلة 17 رجب 1
+ 448 هـ\nحسينية شهداء الطف بالمصلى
+LOCATION:حسينية شهداء الطف بالمصلى
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:النواعي الزينبية – الملا أحمد يتي
+ م والملا حسين المعلم – غداً 7:30 مساءً
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:النواعي الزينبية – الملا أحمد يتي
+ م والملا حسين المعلم – بعد ساعتين
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:altuff-majlis-20261227T154500Z@altuff
+DTSTAMP:20261221T000000Z
+DTSTART:20261227T154500Z
+DTEND:20261227T164500Z
+SUMMARY:الليالي الزينبية – الملا الياس المر
+ زوق
+DESCRIPTION:الليالي الزينبية\nالخطيب: الملا ال
+ ياس المرزوق\nالموعد: ليلة الاثنين 27 ديسمب
+ ر 2026 – 6:45 مساءً\nليلة 18 رجب 1448 هـ\nحسينية ش
+ هداء الطف بالمصلى
+LOCATION:حسينية شهداء الطف بالمصلى
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:الليالي الزينبية – الملا الياس ال
+ مرزوق – غداً 6:45 مساءً
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:الليالي الزينبية – الملا الياس ال
+ مرزوق – بعد ساعتين
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:altuff-majlis-20261228T160000Z@altuff
+DTSTAMP:20261221T000000Z
+DTSTART:20261228T160000Z
+DTEND:20261228T170000Z
+SUMMARY:الليالي الزينبية – الشيخ أحمد الساع
+ ي
+DESCRIPTION:الليالي الزينبية\nالخطيب: الشيخ أح
+ مد الساعي\nالموعد: ليلة الثلاثاء 28 ديسمبر
+  2026 – 7:00 مساءً\nليلة 19 رجب 1448 هـ\nحسينية شه
+ داء الطف بالمصلى
+LOCATION:حسينية شهداء الطف بالمصلى
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:الليالي الزينبية – الشيخ أحمد الس
+ اعي – غداً 7:00 مساءً
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:الليالي الزينبية – الشيخ أحمد الس
+ اعي – بعد ساعتين
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
 END:VCALENDAR
